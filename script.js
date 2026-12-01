@@ -1,16 +1,17 @@
 /* ==========================================================================
-   Francis Xavier Mutyaba — Portfolio interactions
-   Vanilla ES6+, zero dependencies.
+   Francis Xavier Mutyaba — Portfolio interactions (shared by every page)
+   Vanilla ES6+, zero dependencies. Every feature checks that its elements
+   exist, so the same file runs safely on all six pages.
    --------------------------------------------------------------------------
    1. Bootstrap & helpers
    2. Sticky header shadow
    3. Mobile navigation drawer
-   4. Scroll-spy (active nav link)
+   4. Current-page link highlighting
    5. Reveal-on-scroll (cards, skill bars, timeline, milestones)
-   6. Timeline scroll progress
-   7. Project filters
-   8. Copy-to-clipboard + toast
-   9. Contact form validation
+   6. Timeline scroll progress            (education.html)
+   7. Project filters                     (projects.html)
+   8. Copy-to-clipboard + toast           (contact.html)
+   9. Contact form validation             (contact.html)
    10. Portrait fallback & footer year
    ========================================================================== */
 
@@ -29,9 +30,11 @@
 
   /* 2. Sticky header shadow ---------------------------------------------- */
   const header = $('.site-header');
-  const onScrollHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
-  onScrollHeader();
-  window.addEventListener('scroll', onScrollHeader, { passive: true });
+  if (header) {
+    const onScrollHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScrollHeader();
+    window.addEventListener('scroll', onScrollHeader, { passive: true });
+  }
 
   /* 3. Mobile navigation drawer ------------------------------------------ */
   const navToggle = $('.nav-toggle');
@@ -39,76 +42,58 @@
   const navBackdrop = $('.nav-backdrop');
   const navLinks = $$('.nav-link');
 
-  const setNav = (open, { returnFocus = false } = {}) => {
-    navToggle.setAttribute('aria-expanded', String(open));
-    navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    navMenu.classList.toggle('is-open', open);
-    navBackdrop.hidden = !open;
-    document.documentElement.classList.toggle('nav-open', open);
+  if (navToggle && navMenu) {
+    const isNavOpen = () => navToggle.getAttribute('aria-expanded') === 'true';
 
-    if (open) {
-      // Move focus into the drawer for keyboard users.
-      navLinks[0]?.focus({ preventScroll: true });
-    } else if (returnFocus) {
-      navToggle.focus();
-    }
-  };
-  const isNavOpen = () => navToggle.getAttribute('aria-expanded') === 'true';
+    const setNav = (open, { returnFocus = false } = {}) => {
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      navMenu.classList.toggle('is-open', open);
+      if (navBackdrop) navBackdrop.hidden = !open;
+      // Lock page scroll on <html> (locking <body> would break position: sticky).
+      document.documentElement.classList.toggle('nav-open', open);
 
-  navToggle.addEventListener('click', () => setNav(!isNavOpen()));
-  navBackdrop.addEventListener('click', () => setNav(false));
-  navLinks.forEach((link) => link.addEventListener('click', () => { if (isNavOpen()) setNav(false); }));
+      if (open) navLinks[0]?.focus({ preventScroll: true });
+      else if (returnFocus) navToggle.focus();
+    };
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && isNavOpen()) setNav(false, { returnFocus: true });
+    navToggle.addEventListener('click', () => setNav(!isNavOpen()));
+    navBackdrop?.addEventListener('click', () => setNav(false));
+    // Links navigate to another page; close the drawer so it is not left open
+    // when the browser restores this page from the back/forward cache.
+    navLinks.forEach((link) => link.addEventListener('click', () => { if (isNavOpen()) setNav(false); }));
+    window.addEventListener('pageshow', () => { if (isNavOpen()) setNav(false); });
 
-    // Simple focus trap while the drawer is open.
-    if (e.key === 'Tab' && isNavOpen()) {
-      const focusables = [navToggle, ...navLinks];
-      const first = focusables[0];
-      const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
+    document.addEventListener('keydown', (e) => {
+      if (!isNavOpen()) return;
+      if (e.key === 'Escape') { setNav(false, { returnFocus: true }); return; }
 
-  // Close the drawer if the viewport grows back to desktop.
-  mobileQuery.addEventListener('change', (e) => { if (!e.matches && isNavOpen()) setNav(false); });
+      // Keep keyboard focus inside the open drawer.
+      if (e.key === 'Tab') {
+        const focusables = [navToggle, ...navLinks];
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
 
-  /* 4. Scroll-spy -------------------------------------------------------- */
-  const spySections = navLinks
-    .map((link) => $(link.getAttribute('href')))
-    .filter(Boolean);
+    // Close the drawer if the viewport grows back to desktop.
+    mobileQuery.addEventListener('change', (e) => { if (!e.matches && isNavOpen()) setNav(false); });
+  }
 
-  const setActiveLink = (id) => {
+  /* 4. Current-page link highlighting ------------------------------------ */
+  // Each page already marks its own link with aria-current="page" in the HTML.
+  // This fallback covers URLs such as "/" or "/My-portifolio/" (no filename).
+  if (!$('.nav-link[aria-current="page"]')) {
+    const file = window.location.pathname.split('/').pop() || 'index.html';
     navLinks.forEach((link) => {
-      const active = link.getAttribute('href') === `#${id}`;
-      link.classList.toggle('is-active', active);
-      if (active) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
+      if (link.getAttribute('href') === file) {
+        link.classList.add('is-active');
+        link.setAttribute('aria-current', 'page');
+      }
     });
-  };
-
-  const updateSpy = () => {
-    const marker = window.scrollY + window.innerHeight * 0.35;
-    let current = '';
-    spySections.forEach((section) => {
-      if (section.offsetTop <= marker) current = section.id;
-    });
-    // At the very bottom, highlight the last section (Contact).
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-      current = spySections[spySections.length - 1]?.id ?? current;
-    }
-    setActiveLink(current);
-  };
-
-  let spyTicking = false;
-  window.addEventListener('scroll', () => {
-    if (spyTicking) return;
-    spyTicking = true;
-    requestAnimationFrame(() => { updateSpy(); spyTicking = false; });
-  }, { passive: true });
-  updateSpy();
+  }
 
   /* 5. Reveal-on-scroll -------------------------------------------------- */
   const revealTargets = $$('.reveal, .timeline-item');
@@ -120,78 +105,84 @@
         entry.target.classList.add('is-visible');
         obs.unobserve(entry.target);
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
     revealTargets.forEach((el) => revealObserver.observe(el));
   } else {
     revealTargets.forEach((el) => el.classList.add('is-visible'));
   }
 
+  // If the page opens on a #hash (e.g. projects.html#cs50), reveal that target at once.
+  if (window.location.hash) {
+    const target = document.getElementById(window.location.hash.slice(1));
+    target?.classList.add('is-visible');
+  }
+
   /* 6. Timeline scroll progress ----------------------------------------- */
   const timeline = $('#timeline');
   const timelineFill = $('.timeline-progress-fill');
 
-  const updateTimeline = () => {
-    if (!timeline || !timelineFill) return;
-    const rect = timeline.getBoundingClientRect();
-    const start = window.innerHeight * 0.75;        // fill begins when the top hits 75% of viewport
-    const progressed = start - rect.top;
-    const ratio = Math.min(Math.max(progressed / rect.height, 0), 1);
-    timelineFill.style.setProperty('--progress', ratio.toFixed(3));
-  };
-
-  if (!prefersReducedMotion.matches) {
-    let tlTicking = false;
-    const onTimelineScroll = () => {
-      if (tlTicking) return;
-      tlTicking = true;
-      requestAnimationFrame(() => { updateTimeline(); tlTicking = false; });
+  if (timeline && timelineFill) {
+    const updateTimeline = () => {
+      const rect = timeline.getBoundingClientRect();
+      const start = window.innerHeight * 0.75; // fill starts when the top reaches 75% of the viewport
+      const ratio = Math.min(Math.max((start - rect.top) / rect.height, 0), 1);
+      timelineFill.style.setProperty('--progress', ratio.toFixed(3));
     };
-    window.addEventListener('scroll', onTimelineScroll, { passive: true });
-    window.addEventListener('resize', onTimelineScroll);
-    updateTimeline();
-  } else {
-    timelineFill?.style.setProperty('--progress', '1');
+
+    if (prefersReducedMotion.matches) {
+      timelineFill.style.setProperty('--progress', '1');
+    } else {
+      let ticking = false;
+      const onScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => { updateTimeline(); ticking = false; });
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      updateTimeline();
+    }
   }
 
   /* 7. Project filters --------------------------------------------------- */
   const filterButtons = $$('.filter-btn');
-  const projectCards = $$('.project-card');
+  const filterableCards = $$('.project-card[data-category]');
   const filterStatus = $('#filter-status');
-  const FADE_MS = prefersReducedMotion.matches ? 0 : 300;
 
-  const applyFilter = (filter) => {
-    filterButtons.forEach((btn) => {
-      const active = btn.dataset.filter === filter;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', String(active));
-    });
+  if (filterButtons.length && filterableCards.length) {
+    const FADE_MS = prefersReducedMotion.matches ? 0 : 300;
 
-    let visibleCount = 0;
-    projectCards.forEach((card) => {
-      const categories = card.dataset.category.split(' ');
-      const show = filter === 'all' || categories.includes(filter);
-      if (show) visibleCount += 1;
+    const applyFilter = (filter) => {
+      filterButtons.forEach((btn) => {
+        const active = btn.dataset.filter === filter;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
 
-      if (show) {
-        card.classList.remove('is-hidden');
-        // Next frame: fade/scale back in.
-        requestAnimationFrame(() => card.classList.remove('is-hiding'));
-      } else {
-        card.classList.add('is-hiding');
-        window.setTimeout(() => {
-          // Only hide if it is still meant to be hidden (user may have re-clicked).
-          if (card.classList.contains('is-hiding')) card.classList.add('is-hidden');
-        }, FADE_MS);
+      let visibleCount = 0;
+      filterableCards.forEach((card) => {
+        const show = filter === 'all' || card.dataset.category.split(' ').includes(filter);
+        if (show) {
+          visibleCount += 1;
+          card.classList.remove('is-hidden');
+          requestAnimationFrame(() => card.classList.remove('is-hiding'));
+        } else {
+          card.classList.add('is-hiding');
+          window.setTimeout(() => {
+            // Only hide if it is still meant to be hidden (user may have clicked again).
+            if (card.classList.contains('is-hiding')) card.classList.add('is-hidden');
+          }, FADE_MS);
+        }
+      });
+
+      if (filterStatus) {
+        filterStatus.textContent = `Showing ${visibleCount} project${visibleCount === 1 ? '' : 's'}.`;
       }
-    });
+    };
 
-    if (filterStatus) {
-      filterStatus.textContent = `Showing ${visibleCount} project${visibleCount === 1 ? '' : 's'}.`;
-    }
-  };
-
-  filterButtons.forEach((btn) => btn.addEventListener('click', () => applyFilter(btn.dataset.filter)));
+    filterButtons.forEach((btn) => btn.addEventListener('click', () => applyFilter(btn.dataset.filter)));
+  }
 
   /* 8. Copy-to-clipboard + toast ---------------------------------------- */
   const toast = $('#toast');
@@ -205,7 +196,7 @@
     toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 2400);
   };
 
-  // Fallback for browsers/contexts without the async Clipboard API (e.g. http://).
+  // Fallback for contexts without the async Clipboard API (e.g. file:// or http://).
   const legacyCopy = (text) => {
     const ta = document.createElement('textarea');
     ta.value = text;
@@ -267,25 +258,24 @@
     message: (v) => (v.trim().length >= 10 ? '' : 'Please add a few details (at least 10 characters).'),
   };
 
-  const validateField = (field) => {
-    const error = rules[field.name]?.(field.value) ?? '';
-    const wrapper = field.closest('.field');
-    const errorEl = $(`#${field.id}-err`);
-    wrapper.classList.toggle('has-error', Boolean(error));
-    field.setAttribute('aria-invalid', String(Boolean(error)));
-    if (errorEl) errorEl.textContent = error;
-    return !error;
-  };
-
-  const setStatus = (msg, type = '') => {
-    formStatus.textContent = msg;
-    formStatus.className = `form-status${type ? ` is-${type}` : ''}`;
-  };
-
-  if (form) {
+  if (form && formStatus) {
     const fields = $$('input, textarea', form);
 
-    // Validate on blur, and re-validate live once a field has shown an error.
+    const validateField = (field) => {
+      const error = rules[field.name]?.(field.value) ?? '';
+      const errorEl = $(`#${field.id}-err`);
+      field.closest('.field').classList.toggle('has-error', Boolean(error));
+      field.setAttribute('aria-invalid', String(Boolean(error)));
+      if (errorEl) errorEl.textContent = error;
+      return !error;
+    };
+
+    const setStatus = (msg, type = '') => {
+      formStatus.textContent = msg;
+      formStatus.className = `form-status${type ? ` is-${type}` : ''}`;
+    };
+
+    // Validate on blur; re-validate live once a field has shown an error.
     fields.forEach((field) => {
       field.addEventListener('blur', () => { if (field.value) validateField(field); });
       field.addEventListener('input', () => {
@@ -327,24 +317,21 @@
 
       // mailto: fallback
       const subject = encodeURIComponent(`Portfolio enquiry from ${data.name.trim()}`);
-      const body = encodeURIComponent(
-        `${data.message.trim()}\n\n— ${data.name.trim()}\n${data.email.trim()}`
-      );
+      const body = encodeURIComponent(`${data.message.trim()}\n\n— ${data.name.trim()}\n${data.email.trim()}`);
       window.location.href = `mailto:${RECIPIENT}?subject=${subject}&body=${body}`;
-      setStatus('Opening your email app… If nothing happens, email me directly at ' + RECIPIENT + '.', 'success');
+      setStatus(`Opening your email app… If nothing happens, email me directly at ${RECIPIENT}.`, 'success');
       form.reset();
       fields.forEach((f) => f.removeAttribute('aria-invalid'));
     });
   }
 
   /* 10. Portrait fallback & footer year --------------------------------- */
-  const portrait = $('#portrait-img');
-  const markMissing = () => portrait.closest('.portrait-frame').classList.add('img-missing');
-  if (portrait) {
-    if (portrait.complete && portrait.naturalWidth === 0) markMissing();
-    portrait.addEventListener('error', markMissing, { once: true });
-  }
+  // Show the "FX" monogram if the portrait photo is missing.
+  $$('.portrait-img').forEach((img) => {
+    const markMissing = () => img.closest('.portrait-frame')?.classList.add('img-missing');
+    if (img.complete && img.naturalWidth === 0) markMissing();
+    img.addEventListener('error', markMissing, { once: true });
+  });
 
-  const yearEl = $('#year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  $$('.js-year').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 })();

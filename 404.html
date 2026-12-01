@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Francis Xavier Mutyaba</title>
+  <meta name="description" content="The page you were looking for could not be found. Return to the portfolio of Francis Xavier Mutyaba." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#16324F" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316324F'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%23F2B84B'%3EFX%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&amp;display=swap" rel="stylesheet" />
+  <!-- Styles are inline: GitHub Pages can serve this page at any URL depth,
+       where a relative link to style.css would not resolve. -->
+  <style>
+    :root { --navy: #16324F; --teal: #0E7C7B; --gold: #F2B84B; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: rgba(255,255,255,.85); text-align: center;
+      background: radial-gradient(circle at 85% 15%, rgba(14,124,123,.45), transparent 45%), var(--navy);
+    }
+    .brand { font-size: 1.3rem; font-weight: 800; color: #fff; text-decoration: none; }
+    .brand span { color: var(--gold); }
+    .code { margin: 28px 0 8px; font-size: clamp(5rem, 20vw, 9rem); font-weight: 800; line-height: 1; color: var(--gold); }
+    h1 { margin: 0 0 12px; color: #fff; font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    p { max-width: 460px; margin: 0 auto 28px; line-height: 1.6; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 26px; border-radius: 999px;
+      font-weight: 700; text-decoration: none; border: 2px solid transparent; transition: transform .25s; }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-ghost { border-color: rgba(255,255,255,.5); color: #fff; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand js-home" href="index.html">Francis <span>Xavier</span></a>
+    <p class="code" aria-hidden="true">404</p>
+    <h1>This page could not be found</h1>
+    <p>The link may be broken or the page may have moved. Let’s get you back on track.</p>
+    <div class="actions">
+      <a class="btn btn-gold js-home" href="index.html">Back to Home</a>
+      <a class="btn btn-ghost js-projects" href="projects.html">View Projects</a>
+    </div>
+  </main>
+  <script>
+    // On a GitHub Pages project site the root is the first path segment (e.g. /My-portifolio/).
+    // Point the links there so they work from any missing URL depth.
+    (function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      var base = /\.github\.io$/.test(location.hostname) && parts.length ? '/' + parts[0] + '/' : '/';
+      if (location.protocol === 'file:') return;
+      document.querySelectorAll('.js-home').forEach(function (a) { a.href = base + 'index.html'; });
+      document.querySelectorAll('.js-projects').forEach(function (a) { a.href = base + 'projects.html'; });
+    })();
+  </script>
+</body>
+</html>

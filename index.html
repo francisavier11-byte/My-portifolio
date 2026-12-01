@@ -4,59 +4,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ===== Primary SEO ===== -->
+  <!-- ===== SEO ===== -->
   <title>Francis Xavier Mutyaba — Web Developer &amp; Harvard CS50 Graduate</title>
-  <meta name="description" content="Francis Xavier Mutyaba is a certified web developer and Harvard CS50 graduate in Kyegera, Uganda, building fast, responsive websites and Python/SQL applications. Available for internships, junior roles and freelance projects." />
+  <meta name="description" content="Portfolio of Francis Xavier Mutyaba, a certified web developer and Harvard CS50 graduate in Kyegera, Uganda, building fast, responsive websites and Python/SQL applications." />
   <meta name="author" content="Francis Xavier Mutyaba" />
-  <meta name="keywords" content="Francis Xavier Mutyaba, web developer Uganda, CS50, Harvard CS50, front-end developer, WordPress, Webflow, Python, Flask, Kyegera" />
   <meta name="theme-color" content="#16324F" />
 
-  <!-- ===== Open Graph / Social ===== -->
+  <!-- ===== Open Graph ===== -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Francis Xavier Mutyaba" />
   <meta property="og:title" content="Francis Xavier Mutyaba — Web Developer &amp; Harvard CS50 Graduate" />
-  <meta property="og:description" content="Crafting fast, responsive web experiences backed by solid computer science. Certified web developer (Era92 Elevate Hub, 2026) and Harvard CS50 graduate." />
+  <meta property="og:description" content="Crafting fast, responsive web experiences backed by solid computer science." />
   <meta property="og:image" content="WhatsApp Image 2026-11-20 at 2.50.32 PM.jpeg" />
-  <meta property="og:locale" content="en_UG" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Francis Xavier Mutyaba — Web Developer &amp; CS50 Graduate" />
-  <meta name="twitter:description" content="Responsive websites, CMS builds and Python/SQL applications from Kyegera, Uganda." />
 
-  <!-- Inline SVG favicon (no extra file needed) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316324F'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%23F2B84B'%3EFX%3C/text%3E%3C/svg%3E" />
-
-  <!-- ===== Fonts ===== -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- =========================================================
-       HEADER / STICKY NAVIGATION
-       ========================================================= -->
+  <!-- ===== Shared header / navigation ===== -->
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Primary">
-      <a class="brand" href="#hero" aria-label="Francis Xavier — back to top">
-        Francis <span>Xavier</span>
-      </a>
-
+      <a class="brand" href="index.html" aria-label="Francis Xavier — Home">Francis <span>Xavier</span></a>
       <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
-
       <ul class="nav-menu" id="nav-menu">
-        <li><a class="nav-link" href="#about">About</a></li>
-        <li><a class="nav-link" href="#skills">Skills</a></li>
-        <li><a class="nav-link" href="#services">Services</a></li>
-        <li><a class="nav-link" href="#projects">Projects</a></li>
-        <li><a class="nav-link" href="#education">Education</a></li>
-        <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+        <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="skills.html">Skills &amp; Services</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link" href="education.html">Education</a></li>
+        <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
       </ul>
     </nav>
     <div class="nav-backdrop" hidden></div>
@@ -64,10 +51,8 @@
 
   <main id="main">
 
-    <!-- =========================================================
-         HERO
-         ========================================================= -->
-    <section class="hero" id="hero" aria-labelledby="hero-title">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Available for Internships, Junior Roles &amp; Freelance Projects</p>
@@ -77,23 +62,15 @@
             Certified in modern web development and a graduate of Harvard’s CS50, I turn ideas into clean, reliable
             websites and software—from responsive front-end interfaces to Python and SQL applications.
           </p>
-
           <ul class="hero-creds" aria-label="Key credentials">
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-              Website Development Certificate — Era92 Elevate Hub, 2026
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-              Harvard CS50 — Completed &amp; Certified
-            </li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Website Development Certificate — Era92 Elevate Hub, 2026</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Harvard CS50 — Completed &amp; Certified</li>
           </ul>
-
           <div class="hero-actions">
-            <a class="btn btn-gold" href="#projects">Explore My Work
+            <a class="btn btn-gold" href="projects.html">Explore My Work
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
-            <a class="btn btn-outline-light" href="Francis_Xavier_CV.pdf" download>Download CV
+            <a class="btn btn-outline-light btn-download" href="Francis_Xavier_CV.pdf" download>Download CV
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>
             </a>
           </div>
@@ -101,12 +78,7 @@
 
         <figure class="hero-portrait">
           <div class="portrait-frame">
-            <img
-              src="WhatsApp Image 2026-11-20 at 2.50.32 PM.jpeg"
-              alt="Portrait of Francis Xavier Mutyaba, web developer"
-              width="480" height="580"
-              fetchpriority="high"
-              id="portrait-img" />
+            <img class="portrait-img" src="WhatsApp Image 2026-11-20 at 2.50.32 PM.jpeg" alt="Portrait of Francis Xavier Mutyaba, web developer" width="480" height="600" fetchpriority="high" />
             <span class="portrait-fallback" aria-hidden="true">FX</span>
           </div>
           <figcaption class="portrait-card">
@@ -117,17 +89,13 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         TECH MARQUEE
-         ========================================================= -->
+    <!-- ===== Tech marquee ===== -->
     <div class="marquee" role="region" aria-label="Core technologies">
       <div class="marquee-track">
-        <!-- Original list (read by screen readers) -->
         <ul class="marquee-list">
           <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Python</li><li>C</li>
           <li>SQL</li><li>Flask</li><li>WordPress</li><li>Webflow</li><li>Git</li>
         </ul>
-        <!-- Duplicate for the seamless loop (hidden from assistive tech) -->
         <ul class="marquee-list" aria-hidden="true">
           <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Python</li><li>C</li>
           <li>SQL</li><li>Flask</li><li>WordPress</li><li>Webflow</li><li>Git</li>
@@ -135,632 +103,165 @@
       </div>
     </div>
 
-    <!-- =========================================================
-         ABOUT
-         ========================================================= -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-copy reveal">
-          <p class="eyebrow">About Me</p>
-          <h2 id="about-title">Bridging thoughtful web design with core software engineering.</h2>
-          <p class="lead">
-            I am a Ugandan web developer passionate about building digital products that are intuitive, accessible,
-            and engineered to perform on every device.
-          </p>
-          <p>
-            After completing my advanced secondary studies at Kakugumbe Senior Secondary School in 2024, I earned my
-            Certificate in Website Development at Era92 Elevate Hub in 2026—mastering responsive layouts, JavaScript
-            interactivity, and CMS platforms. Determined to go deeper beneath the surface of the web, I completed
-            Harvard University's CS50: Introduction to Computer Science, earning my certificate after building projects
-            in C, Python, SQL, and Flask. Today, I combine visual craftsmanship with algorithmic problem-solving and am
-            eager to contribute to an ambitious engineering team.
-          </p>
-          <p class="about-langs"><strong>Languages:</strong> English · Luganda · Lusoga</p>
-        </div>
+    <!-- ===== At a glance ===== -->
+    <section class="section section-tight" aria-labelledby="glance-title">
+      <div class="container">
+        <h2 id="glance-title" class="sr-only">At a glance</h2>
+        <ul class="stats">
+          <li class="stat reveal"><strong>5</strong><span>Featured projects &amp; coursework</span></li>
+          <li class="stat reveal"><strong>2</strong><span>Certificates earned in 2026</span></li>
+          <li class="stat reveal"><strong>5/5</strong><span>Harvard CS50 stages completed</span></li>
+          <li class="stat reveal"><strong>3</strong><span>Languages: English, Luganda, Lusoga</span></li>
+        </ul>
+      </div>
+    </section>
 
-        <ul class="fact-grid" aria-label="Quick facts">
-          <li class="fact-card reveal">
-            <span class="fact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.8 9.2v4L12 20l6.8-3.8v-4L12 16l-6.8-3.8z"/></svg>
-            </span>
-            <h3>Harvard CS50 Certified</h3>
-            <p>Completed CS50x Computer Science · 2026</p>
+    <!-- ===== Explore the site ===== -->
+    <section class="section section-soft" aria-labelledby="explore-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Explore</p>
+          <h2 id="explore-title">Bridging thoughtful web design with core software engineering.</h2>
+          <p>I am a Ugandan web developer passionate about building digital products that are intuitive, accessible, and engineered to perform on every device.</p>
+        </header>
+
+        <ul class="page-cards">
+          <li class="reveal">
+            <a class="page-card" href="about.html">
+              <span class="page-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>
+              <h3>About Me</h3>
+              <p>My story, from Kakugumbe SSS to Era92 Elevate Hub and Harvard’s CS50.</p>
+              <span class="page-card-link">Read my story <span aria-hidden="true">→</span></span>
+            </a>
           </li>
-          <li class="fact-card reveal">
-            <span class="fact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <h3>Web Development Certified</h3>
-            <p>Era92 Elevate Hub · Feb – Sep 2026</p>
+          <li class="reveal">
+            <a class="page-card" href="skills.html">
+              <span class="page-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg></span>
+              <h3>Skills &amp; Services</h3>
+              <p>Front-end, CMS and computer-science skills, and the solutions I deliver.</p>
+              <span class="page-card-link">See my toolkit <span aria-hidden="true">→</span></span>
+            </a>
           </li>
-          <li class="fact-card reveal">
-            <span class="fact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Multilingual Communicator</h3>
-            <p>Fluent in English, Luganda &amp; Lusoga</p>
+          <li class="reveal">
+            <a class="page-card" href="projects.html">
+              <span class="page-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></span>
+              <h3>Projects</h3>
+              <p>Live websites and CS50 software, each with a detailed project breakdown.</p>
+              <span class="page-card-link">View projects <span aria-hidden="true">→</span></span>
+            </a>
           </li>
-          <li class="fact-card reveal">
-            <span class="fact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-            </span>
-            <h3>Based in Uganda</h3>
-            <p>Kyegera, Central Region (Open to Remote &amp; On-Site)</p>
+          <li class="reveal">
+            <a class="page-card" href="education.html">
+              <span class="page-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 11-6-11-6z"/><path d="M5 11.5V16c0 1.7 3.1 3 7 3s7-1.3 7-3v-4.5"/></svg></span>
+              <h3>Education</h3>
+              <p>Certifications, academic history and my completed CS50 milestones.</p>
+              <span class="page-card-link">See credentials <span aria-hidden="true">→</span></span>
+            </a>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- =========================================================
-         SKILLS
-         ========================================================= -->
-    <section class="section section-soft" id="skills" aria-labelledby="skills-title">
+    <!-- ===== Featured projects ===== -->
+    <section class="section" aria-labelledby="featured-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">Technical Skills</p>
-          <h2 id="skills-title">Tools, Languages &amp; Technologies</h2>
-          <p>A balanced toolkit spanning modern front-end development, CMS platforms, and foundational computer science.</p>
+          <p class="eyebrow">Featured Work</p>
+          <h2 id="featured-title">Recent Projects</h2>
+          <p>A selection of live websites and CS50 software. Every project has a full breakdown on the Projects page.</p>
         </header>
 
-        <div class="skills-grid">
-          <!-- Front-End -->
-          <article class="skill-card reveal" aria-labelledby="sk-fe">
-            <div class="skill-card-head">
-              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
-              <h3 id="sk-fe">Front-End Development</h3>
-            </div>
-            <ul class="skill-list">
-              <li class="skill">
-                <div class="skill-meta"><span>HTML5 &amp; Semantic Markup</span><span class="skill-level">Proficient</span></div>
-                <div class="bar" role="progressbar" aria-label="HTML5 and Semantic Markup" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span class="bar-fill fill-navy" style="--level: 85%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>CSS3 &amp; Responsive Design</span><span class="skill-level">Proficient</span></div>
-                <div class="bar" role="progressbar" aria-label="CSS3 and Responsive Design" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span class="bar-fill fill-navy" style="--level: 85%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>Bootstrap</span><span class="skill-level">Comfortable</span></div>
-                <div class="bar" role="progressbar" aria-label="Bootstrap" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span class="bar-fill fill-teal" style="--level: 75%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>JavaScript (ES6+)</span><span class="skill-level">Intermediate</span></div>
-                <div class="bar" role="progressbar" aria-label="JavaScript ES6+" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="bar-fill fill-teal" style="--level: 65%"></span></div>
-              </li>
-            </ul>
-          </article>
+        <ul class="projects-grid">
+          <li class="project-card reveal">
+            <article>
+              <div class="project-thumb thumb-rose" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#16324F"/><rect x="20" y="30" width="280" height="10" fill="#16324F"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><path d="M80 104c-14-10-24-18-24-30a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 12-10 20-24 30z" fill="#E86A92"/><rect x="128" y="62" width="140" height="12" rx="6" fill="#16324F"/><rect x="128" y="82" width="110" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="96" width="124" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="116" width="64" height="18" rx="9" fill="#0E7C7B"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Full-Stack Web App</p>
+                <h3>MamaCare Uganda</h3>
+                <p>A maternal health and care web application designed to provide accessible guidance and digital support.</p>
+                <div class="project-links">
+                  <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="projects.html#mamacare">Details<span class="sr-only"> about MamaCare Uganda</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="project-card reveal">
+            <article>
+              <div class="project-thumb thumb-teal" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#0E7C7B"/><rect x="20" y="30" width="280" height="10" fill="#0E7C7B"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><rect x="36" y="54" width="120" height="12" rx="6" fill="#16324F"/><rect x="36" y="74" width="96" height="8" rx="4" fill="#D9E2EC"/><rect x="36" y="92" width="58" height="16" rx="8" fill="#F2B84B"/><rect x="190" y="52" width="92" height="60" rx="8" fill="#E6F4F1"/><path d="M225 62h16v10h10v16h-10v10h-16V88h-10V72h10z" fill="#0E7C7B"/><rect x="36" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="122" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="208" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Website</p>
+                <h3>VitaHealth Web Platform</h3>
+                <p>A modern, responsive healthcare and wellness website with mobile-first navigation and accessible typography.</p>
+                <div class="project-links">
+                  <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="projects.html#vitahealth">Details<span class="sr-only"> about VitaHealth</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="project-card reveal">
+            <article>
+              <div class="project-thumb thumb-navy" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#0F2438"/><circle cx="34" cy="31" r="3.5" fill="#F2B84B"/><text x="36" y="62" font-family="monospace" font-size="12" fill="#F2B84B">$ make speller</text><text x="36" y="82" font-family="monospace" font-size="12" fill="#9FB3C8">#include &lt;stdio.h&gt;</text><text x="36" y="100" font-family="monospace" font-size="12" fill="#fff">int main(void) {</text><text x="52" y="118" font-family="monospace" font-size="12" fill="#fff">printf("hello, world");</text><text x="36" y="136" font-family="monospace" font-size="12" fill="#fff">}</text><text x="36" y="156" font-family="monospace" font-size="12" fill="#7ED6C8">✓ check50: all tests passed</text></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">CS50 Coursework</p>
+                <h3>Harvard CS50 Capstone &amp; Problem Sets</h3>
+                <p>Memory-safe C algorithms, data structures, Python scripts and SQL queries completed for Harvard's CS50 certificate.</p>
+                <div class="project-links">
+                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repositories (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="projects.html#cs50">Details<span class="sr-only"> about the CS50 coursework</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
 
-          <!-- CMS -->
-          <article class="skill-card reveal" aria-labelledby="sk-cms">
-            <div class="skill-card-head">
-              <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M9 9v11" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-              </span>
-              <h3 id="sk-cms">CMS &amp; Visual Platforms</h3>
-            </div>
-            <ul class="skill-list">
-              <li class="skill">
-                <div class="skill-meta"><span>WordPress</span><span class="skill-level">Proficient</span></div>
-                <div class="bar" role="progressbar" aria-label="WordPress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar-fill fill-navy" style="--level: 80%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>Webflow</span><span class="skill-level">Proficient</span></div>
-                <div class="bar" role="progressbar" aria-label="Webflow" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar-fill fill-navy" style="--level: 80%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>Git &amp; GitHub</span><span class="skill-level">Comfortable</span></div>
-                <div class="bar" role="progressbar" aria-label="Git and GitHub" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span class="bar-fill fill-teal" style="--level: 70%"></span></div>
-              </li>
-            </ul>
-          </article>
-
-          <!-- CS & Backend -->
-          <article class="skill-card reveal" aria-labelledby="sk-cs">
-            <div class="skill-card-head">
-              <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M12 18h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-              <h3 id="sk-cs">Computer Science &amp; Backend Foundations</h3>
-            </div>
-            <ul class="skill-list">
-              <li class="skill">
-                <div class="skill-meta"><span>Python</span><span class="skill-level">Comfortable</span></div>
-                <div class="bar" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span class="bar-fill fill-teal" style="--level: 70%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>C Programming</span><span class="skill-level">Comfortable</span></div>
-                <div class="bar" role="progressbar" aria-label="C Programming" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="bar-fill fill-teal" style="--level: 65%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>SQL &amp; Relational Databases</span><span class="skill-level">Comfortable</span></div>
-                <div class="bar" role="progressbar" aria-label="SQL and Relational Databases" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="bar-fill fill-teal" style="--level: 65%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill-meta"><span>Flask Web Framework</span><span class="skill-level">Intermediate</span></div>
-                <div class="bar" role="progressbar" aria-label="Flask Web Framework" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span class="bar-fill fill-teal" style="--level: 60%"></span></div>
-              </li>
-            </ul>
-          </article>
-        </div>
-
-        <aside class="next-focus reveal" aria-label="Currently exploring">
-          <strong>Next focus:</strong>
-          <ul>
-            <li>React</li><li>REST APIs</li><li>TypeScript</li><li>Node.js</li><li>UI/UX Accessibility</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SERVICES + CTA BANNER
-         ========================================================= -->
-    <section class="section" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow">How I Can Add Value</p>
-          <h2 id="services-title">Solutions I Deliver</h2>
-          <p>Dependable, mobile-first websites and web applications tailored for startups, schools, organizations, and growing businesses.</p>
-        </header>
-
-        <div class="services-grid">
-          <article class="service-card reveal" tabindex="0">
-            <span class="service-num">01</span>
-            <span class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="2"/><rect x="17" y="8" width="5" height="11" rx="1"/><path d="M6 19h6"/></svg>
-            </span>
-            <h3>Responsive Web Development</h3>
-            <p>Fast, accessible, mobile-first websites engineered from scratch with clean HTML, CSS, and JavaScript.</p>
-          </article>
-          <article class="service-card reveal" tabindex="0">
-            <span class="service-num">02</span>
-            <span class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-            </span>
-            <h3>CMS &amp; Business Websites</h3>
-            <p>Easy-to-manage WordPress and Webflow sites for businesses, schools and portfolios—built so your team can update content effortlessly.</p>
-          </article>
-          <article class="service-card reveal" tabindex="0">
-            <span class="service-num">03</span>
-            <span class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
-            </span>
-            <h3>Interactive UI &amp; Custom Features</h3>
-            <p>Dynamic forms, database-backed Python/Flask tools, and custom UI interactions that elevate user engagement.</p>
-          </article>
-        </div>
+        <p class="section-actions reveal"><a class="btn btn-navy" href="projects.html">See All Projects <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></p>
       </div>
 
       <div class="cta-banner reveal">
         <div class="container cta-inner">
           <div>
-            <h3>Ready to launch your next web project?</h3>
+            <h2>Ready to launch your next web project?</h2>
             <p>Let's discuss your goals and bring your vision online.</p>
           </div>
-          <a class="btn btn-gold" href="#contact">Start a Conversation</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         PROJECTS
-         ========================================================= -->
-    <section class="section section-soft" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow">Portfolio</p>
-          <h2 id="projects-title">Featured Projects &amp; Coursework</h2>
-          <p>Selected client-style websites and CS50 software projects demonstrating practical problem-solving.</p>
-        </header>
-
-        <div class="filters" role="group" aria-label="Filter projects by category">
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Websites</button>
-          <button class="filter-btn" type="button" data-filter="cs50" aria-pressed="false">CS50 &amp; Software</button>
-        </div>
-        <p class="sr-only" id="filter-status" aria-live="polite"></p>
-
-        <ul class="projects-grid">
-          <!-- 1. MamaCare -->
-          <li class="project-card" data-category="web cs50">
-            <article>
-              <div class="project-thumb thumb-rose" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg">
-                  <rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/>
-                  <rect x="20" y="18" width="280" height="22" rx="10" fill="#16324F"/>
-                  <rect x="20" y="30" width="280" height="10" fill="#16324F"/>
-                  <circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/>
-                  <path d="M80 104c-14-10-24-18-24-30a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 12-10 20-24 30z" fill="#E86A92"/>
-                  <rect x="128" y="62" width="140" height="12" rx="6" fill="#16324F"/>
-                  <rect x="128" y="82" width="110" height="8" rx="4" fill="#D9E2EC"/>
-                  <rect x="128" y="96" width="124" height="8" rx="4" fill="#D9E2EC"/>
-                  <rect x="128" y="116" width="64" height="18" rx="9" fill="#0E7C7B"/>
-                  <rect x="40" y="140" width="76" height="14" rx="4" fill="#F0F4F8"/>
-                </svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Full-Stack Web App</p>
-                <h3>MamaCare Uganda</h3>
-                <p>A maternal health and care web application designed to provide accessible guidance and digital support, built as a practical software solution.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>Python</li><li>HTML/CSS</li><li>JavaScript</li><li>Web App</li>
-                </ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
-                  <a class="link-btn link-ghost" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> profile (opens in new tab)</span></a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <!-- 2. VitaHealth -->
-          <li class="project-card" data-category="web">
-            <article>
-              <div class="project-thumb thumb-teal" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg">
-                  <rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/>
-                  <rect x="20" y="18" width="280" height="22" rx="10" fill="#0E7C7B"/>
-                  <rect x="20" y="30" width="280" height="10" fill="#0E7C7B"/>
-                  <circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/>
-                  <rect x="36" y="54" width="120" height="12" rx="6" fill="#16324F"/>
-                  <rect x="36" y="74" width="96" height="8" rx="4" fill="#D9E2EC"/>
-                  <rect x="36" y="92" width="58" height="16" rx="8" fill="#F2B84B"/>
-                  <rect x="190" y="52" width="92" height="60" rx="8" fill="#E6F4F1"/>
-                  <path d="M228 70h16v10h10v16h-10v10h-16v-10h-10V80h10z" fill="#0E7C7B" transform="translate(-3 -8) scale(1)"/>
-                  <rect x="36" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/>
-                  <rect x="122" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/>
-                  <rect x="208" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/>
-                </svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Website</p>
-                <h3>VitaHealth Web Platform</h3>
-                <p>A modern, responsive healthcare and wellness website featuring clean service layouts, mobile-first navigation, and accessible typography.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li>
-                </ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
-                  <a class="link-btn link-ghost" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">Source Code<span class="sr-only"> on GitHub (opens in new tab)</span></a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <!-- 3. Rabito -->
-          <li class="project-card" data-category="web">
-            <article>
-              <div class="project-thumb thumb-gold" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg">
-                  <rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/>
-                  <rect x="20" y="18" width="280" height="22" rx="10" fill="#1F2933"/>
-                  <rect x="20" y="30" width="280" height="10" fill="#1F2933"/>
-                  <circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/>
-                  <rect x="20" y="40" width="280" height="62" fill="#16324F"/>
-                  <rect x="100" y="56" width="120" height="12" rx="6" fill="#fff"/>
-                  <rect x="124" y="76" width="72" height="14" rx="7" fill="#F2B84B"/>
-                  <rect x="36" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/>
-                  <rect x="124" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/>
-                  <rect x="212" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/>
-                  <circle cx="72" cy="128" r="7" fill="#0E7C7B"/><circle cx="160" cy="128" r="7" fill="#0E7C7B"/><circle cx="248" cy="128" r="7" fill="#0E7C7B"/>
-                </svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Website</p>
-                <h3>Rabito Web Project</h3>
-                <p>A custom multi-section business website built during intensive web development training, optimized for cross-device compatibility and speed.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>WordPress</li><li>Responsive UI</li><li>CSS3</li>
-                </ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://rabito.unaux.com" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of Rabito (opens in new tab)</span> ↗</a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <!-- 4. CS50 -->
-          <li class="project-card" data-category="cs50">
-            <article>
-              <div class="project-thumb thumb-navy" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg">
-                  <rect x="20" y="18" width="280" height="150" rx="10" fill="#0F2438"/>
-                  <circle cx="34" cy="31" r="3.5" fill="#F2B84B"/><circle cx="46" cy="31" r="3.5" fill="#52606D"/><circle cx="58" cy="31" r="3.5" fill="#52606D"/>
-                  <text x="36" y="62" font-family="monospace" font-size="12" fill="#F2B84B">$ make speller</text>
-                  <text x="36" y="82" font-family="monospace" font-size="12" fill="#9FB3C8">#include &lt;stdio.h&gt;</text>
-                  <text x="36" y="100" font-family="monospace" font-size="12" fill="#7ED6C8">int</text>
-                  <text x="62" y="100" font-family="monospace" font-size="12" fill="#fff">main(void) {</text>
-                  <text x="52" y="118" font-family="monospace" font-size="12" fill="#fff">printf("hello, world");</text>
-                  <text x="36" y="136" font-family="monospace" font-size="12" fill="#fff">}</text>
-                  <text x="36" y="156" font-family="monospace" font-size="12" fill="#7ED6C8">✓ check50: all tests passed</text>
-                </svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">CS50 Coursework</p>
-                <h3>Harvard CS50 Capstone &amp; Problem Sets</h3>
-                <p>A collection of memory-safe C algorithms, data structure implementations, Python automation scripts, and SQL queries completed for Harvard's CS50 certificate.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>C</li><li>Python</li><li>SQL</li><li>Data Structures</li>
-                </ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">Explore Repositories<span class="sr-only"> on GitHub (opens in new tab)</span> ↗</a>
-                </div>
-              </div>
-            </article>
-          </li>
-
-          <!-- 5. Portfolio -->
-          <li class="project-card" data-category="web">
-            <article>
-              <div class="project-thumb thumb-mix" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg">
-                  <rect x="20" y="18" width="200" height="150" rx="10" fill="#fff"/>
-                  <rect x="20" y="18" width="200" height="22" rx="10" fill="#16324F"/>
-                  <rect x="20" y="30" width="200" height="10" fill="#16324F"/>
-                  <circle cx="34" cy="29" r="3.5" fill="#F2B84B"/>
-                  <rect x="36" y="54" width="100" height="10" rx="5" fill="#16324F"/>
-                  <rect x="36" y="70" width="80" height="6" rx="3" fill="#D9E2EC"/>
-                  <rect x="36" y="84" width="48" height="14" rx="7" fill="#F2B84B"/>
-                  <rect x="150" y="50" width="54" height="64" rx="8" fill="#0E7C7B"/>
-                  <rect x="156" y="56" width="54" height="64" rx="8" fill="none" stroke="#F2B84B" stroke-width="3"/>
-                  <rect x="36" y="128" width="168" height="6" rx="3" fill="#D9E2EC"/>
-                  <rect x="36" y="128" width="130" height="6" rx="3" fill="#0E7C7B"/>
-                  <rect x="36" y="144" width="168" height="6" rx="3" fill="#D9E2EC"/>
-                  <rect x="36" y="144" width="100" height="6" rx="3" fill="#16324F"/>
-                  <rect x="236" y="48" width="64" height="112" rx="12" fill="#fff"/>
-                  <rect x="244" y="62" width="48" height="6" rx="3" fill="#16324F"/>
-                  <rect x="244" y="76" width="36" height="4" rx="2" fill="#D9E2EC"/>
-                  <rect x="244" y="88" width="48" height="36" rx="6" fill="#0E7C7B"/>
-                  <rect x="244" y="132" width="30" height="10" rx="5" fill="#F2B84B"/>
-                </svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Website</p>
-                <h3>Personal Developer Portfolio</h3>
-                <p>This site: a hand-coded, dependency-free portfolio with semantic HTML, a custom CSS design system, scroll-reactive animations and an accessible, validated contact form.</p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>HTML5</li><li>CSS Grid</li><li>Vanilla JS</li><li>Accessibility</li>
-                </ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only"> (opens in new tab)</span> ↗</a>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         EDUCATION & CS50 MILESTONES
-         ========================================================= -->
-    <section class="section" id="education" aria-labelledby="education-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow">Credentials</p>
-          <h2 id="education-title">Education &amp; Certifications</h2>
-          <p>A documented track record of academic achievement and hands-on technical training.</p>
-        </header>
-
-        <ol class="timeline" id="timeline">
-          <li class="timeline-progress" aria-hidden="true"><span class="timeline-progress-fill"></span></li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="timeline-card">
-              <p class="timeline-meta"><span class="year">2026</span><span class="status status-gold">Certified</span></p>
-              <h3>Certificate in Website Development</h3>
-              <p class="timeline-org">Era92 Elevate Hub, Lungujja (Kosovo)</p>
-              <p>Intensive 8-month practical training (Feb – Sep 2026) in front-end engineering, responsive design, WordPress, and Webflow.</p>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="timeline-card">
-              <p class="timeline-meta"><span class="year">2026</span><span class="status status-gold">Completed &amp; Certified</span></p>
-              <h3>CS50: Introduction to Computer Science</h3>
-              <p class="timeline-org">Harvard University (Online)</p>
-              <p>Earned the official CS50 certificate covering algorithmic thinking, memory management in C, data structures, Python, SQL, HTML/CSS/JavaScript, and Flask.</p>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="timeline-card">
-              <p class="timeline-meta"><span class="year">2024</span><span class="status">Completed</span></p>
-              <h3>Uganda Advanced Certificate of Education (UACE)</h3>
-              <p class="timeline-org">Kakugumbe Senior Secondary School, Kassanda</p>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="timeline-card">
-              <p class="timeline-meta"><span class="year">2022</span><span class="status">Completed</span></p>
-              <h3>Uganda Certificate of Education (UCE)</h3>
-              <p class="timeline-org">Bombo Senior Secondary School, Luweero</p>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="timeline-card">
-              <p class="timeline-meta"><span class="year">2017</span><span class="status">Completed</span></p>
-              <h3>Primary Leaving Examination (PLE)</h3>
-              <p class="timeline-org">Bombo Mixed / St. Joseph, Luweero</p>
-            </article>
-          </li>
-        </ol>
-
-        <!-- CS50 Milestones -->
-        <div class="milestones reveal" aria-labelledby="milestones-title">
-          <div class="milestones-head">
-            <h3 id="milestones-title">Harvard CS50 — Mastery Milestones</h3>
-            <p class="milestones-badge">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-              5 / 5 stages completed
-            </p>
-          </div>
-          <ol class="milestone-grid">
-            <li class="milestone">
-              <span class="milestone-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span>
-              <span class="milestone-stage">Stage 01 · Completed</span>
-              <strong>Scratch &amp; Computational Thinking</strong>
-            </li>
-            <li class="milestone">
-              <span class="milestone-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span>
-              <span class="milestone-stage">Stage 02 · Completed</span>
-              <strong>C &amp; Memory Management</strong>
-            </li>
-            <li class="milestone">
-              <span class="milestone-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span>
-              <span class="milestone-stage">Stage 03 · Completed</span>
-              <strong>Algorithms &amp; Data Structures</strong>
-            </li>
-            <li class="milestone">
-              <span class="milestone-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span>
-              <span class="milestone-stage">Stage 04 · Completed</span>
-              <strong>Python &amp; SQL</strong>
-            </li>
-            <li class="milestone">
-              <span class="milestone-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span>
-              <span class="milestone-stage">Stage 05 · Completed</span>
-              <strong>HTML, CSS, JavaScript &amp; Flask</strong>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         CONTACT
-         ========================================================= -->
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <header class="section-head section-head-light reveal">
-          <p class="eyebrow eyebrow-light">Get in Touch</p>
-          <h2 id="contact-title">Let’s Build Something Great Together</h2>
-          <p>Whether you are hiring for a junior developer role, offering an internship or scholarship, or need a reliable website built from scratch—I would love to hear from you.</p>
-        </header>
-
-        <div class="contact-grid">
-          <ul class="contact-cards">
-            <!-- Email (with copy) -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">Email</span>
-                <a href="mailto:Francisavier11@gmail.com" id="email-address">Francisavier11@gmail.com</a>
-              </div>
-              <button class="copy-btn" type="button" data-copy="Francisavier11@gmail.com" aria-label="Copy email address">Copy</button>
-            </li>
-
-            <!-- Phone -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">Phone</span>
-                <a href="tel:+256773434081">+256 773 434 081</a>
-              </div>
-            </li>
-
-            <!-- WhatsApp -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">WhatsApp</span>
-                <a href="https://wa.me/256708806862" target="_blank" rel="noopener noreferrer">Direct Chat<span class="sr-only"> on WhatsApp (opens in new tab)</span></a>
-              </div>
-            </li>
-
-            <!-- GitHub -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon-fill"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">GitHub</span>
-                <a href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">github.com/francisavier11-byte<span class="sr-only"> (opens in new tab)</span></a>
-              </div>
-            </li>
-
-            <!-- LinkedIn -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon-fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">LinkedIn</span>
-                <!-- TODO: replace with the exact profile URL, e.g. https://www.linkedin.com/in/your-slug/ -->
-                <a href="https://www.linkedin.com/search/results/people/?keywords=Francis%20Xavier%20Mutyaba" target="_blank" rel="noopener noreferrer">Francis Xavier<span class="sr-only"> on LinkedIn (opens in new tab)</span></a>
-              </div>
-            </li>
-
-            <!-- Location -->
-            <li class="contact-card reveal">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 21s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-label">Location</span>
-                <span class="contact-value">Kyegera, Uganda</span>
-                <span class="contact-note">Referees available upon request</span>
-              </div>
-            </li>
-          </ul>
-
-          <!-- Contact form -->
-          <form class="contact-form reveal" id="contact-form" novalidate aria-labelledby="form-title">
-            <h3 id="form-title">Send a Message</h3>
-
-            <div class="field">
-              <label for="cf-name">Full Name</label>
-              <input id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="cf-name-err" />
-              <p class="field-error" id="cf-name-err" aria-live="polite"></p>
-            </div>
-
-            <div class="field">
-              <label for="cf-email">Email Address</label>
-              <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-err" />
-              <p class="field-error" id="cf-email-err" aria-live="polite"></p>
-            </div>
-
-            <div class="field">
-              <label for="cf-message">Project or Opportunity Details</label>
-              <textarea id="cf-message" name="message" rows="5" required minlength="10" aria-describedby="cf-message-err"></textarea>
-              <p class="field-error" id="cf-message-err" aria-live="polite"></p>
-            </div>
-
-            <button class="btn btn-gold btn-block" type="submit">Send Message
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7z" /></svg>
-            </button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
+          <a class="btn btn-gold" href="contact.html">Start a Conversation</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- =========================================================
-       FOOTER
-       ========================================================= -->
+  <!-- ===== Shared footer ===== -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand" href="#hero">Francis <span>Xavier</span></a>
-      <p>© <span id="year">2026</span> Francis Xavier Mutyaba · Kyegera, Uganda</p>
-      <a class="back-top" href="#hero">Back to top <span aria-hidden="true">↑</span></a>
+      <div class="footer-brand">
+        <a class="brand" href="index.html">Francis <span>Xavier</span></a>
+        <p>Full-Stack Web Developer · Harvard CS50 Graduate</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills &amp; Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> Francis Xavier Mutyaba · Kyegera, Uganda</p>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 
-  <!-- Global toast for copy feedback etc. -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
   <script src="script.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projects | Francis Xavier Mutyaba — Websites &amp; CS50 Software</title>
+  <meta name="description" content="Featured projects by Francis Xavier Mutyaba: MamaCare Uganda, VitaHealth, Rabito, Harvard CS50 problem sets and this portfolio, with live links and detailed breakdowns." />
+  <meta name="author" content="Francis Xavier Mutyaba" />
+  <meta name="theme-color" content="#16324F" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Francis Xavier Mutyaba" />
+  <meta property="og:title" content="Projects — Francis Xavier Mutyaba" />
+  <meta property="og:description" content="Client-style websites and CS50 software projects demonstrating practical problem-solving." />
+  <meta property="og:image" content="WhatsApp Image 2026-11-20 at 2.50.32 PM.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316324F'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%23F2B84B'%3EFX%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="projects">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Francis Xavier — Home">Francis <span>Xavier</span></a>
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="skills.html">Skills &amp; Services</a></li>
+        <li><a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-link" href="education.html">Education</a></li>
+        <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Projects</li></ol>
+        </nav>
+        <p class="eyebrow eyebrow-light">Portfolio</p>
+        <h1 id="page-title">Featured Projects &amp; Coursework</h1>
+        <p class="page-lead">Selected client-style websites and CS50 software projects demonstrating practical problem-solving.</p>
+      </div>
+    </section>
+
+    <!-- ===== Filterable grid ===== -->
+    <section class="section section-soft" aria-labelledby="grid-title">
+      <div class="container">
+        <h2 id="grid-title" class="sr-only">All projects</h2>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Websites</button>
+          <button class="filter-btn" type="button" data-filter="cs50" aria-pressed="false">CS50 &amp; Software</button>
+        </div>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+        <ul class="projects-grid">
+          <!-- MamaCare -->
+          <li class="project-card" data-category="web cs50">
+            <article>
+              <div class="project-thumb thumb-rose" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#16324F"/><rect x="20" y="30" width="280" height="10" fill="#16324F"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><path d="M80 104c-14-10-24-18-24-30a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 12-10 20-24 30z" fill="#E86A92"/><rect x="128" y="62" width="140" height="12" rx="6" fill="#16324F"/><rect x="128" y="82" width="110" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="96" width="124" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="116" width="64" height="18" rx="9" fill="#0E7C7B"/><rect x="40" y="140" width="76" height="14" rx="4" fill="#F0F4F8"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Full-Stack Web App</p>
+                <h3>MamaCare Uganda</h3>
+                <p>A maternal health and care web application designed to provide accessible guidance and digital support, built as a practical software solution.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>HTML/CSS</li><li>JavaScript</li><li>Web App</li></ul>
+                <div class="project-links">
+                  <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="#mamacare">Details<span class="sr-only"> about MamaCare Uganda</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- VitaHealth -->
+          <li class="project-card" data-category="web">
+            <article>
+              <div class="project-thumb thumb-teal" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#0E7C7B"/><rect x="20" y="30" width="280" height="10" fill="#0E7C7B"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><rect x="36" y="54" width="120" height="12" rx="6" fill="#16324F"/><rect x="36" y="74" width="96" height="8" rx="4" fill="#D9E2EC"/><rect x="36" y="92" width="58" height="16" rx="8" fill="#F2B84B"/><rect x="190" y="52" width="92" height="60" rx="8" fill="#E6F4F1"/><path d="M225 62h16v10h10v16h-10v10h-16V88h-10V72h10z" fill="#0E7C7B"/><rect x="36" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="122" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="208" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Website</p>
+                <h3>VitaHealth Web Platform</h3>
+                <p>A modern, responsive healthcare and wellness website featuring clean service layouts, mobile-first navigation, and accessible typography.</p>
+                <ul class="tags" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li></ul>
+                <div class="project-links">
+                  <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="#vitahealth">Details<span class="sr-only"> about VitaHealth</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Rabito -->
+          <li class="project-card" data-category="web">
+            <article>
+              <div class="project-thumb thumb-gold" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#1F2933"/><rect x="20" y="30" width="280" height="10" fill="#1F2933"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><rect x="20" y="40" width="280" height="62" fill="#16324F"/><rect x="100" y="56" width="120" height="12" rx="6" fill="#fff"/><rect x="124" y="76" width="72" height="14" rx="7" fill="#F2B84B"/><rect x="36" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><rect x="124" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><rect x="212" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><circle cx="72" cy="128" r="7" fill="#0E7C7B"/><circle cx="160" cy="128" r="7" fill="#0E7C7B"/><circle cx="248" cy="128" r="7" fill="#0E7C7B"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Website</p>
+                <h3>Rabito Web Project</h3>
+                <p>A custom multi-section business website built during intensive web development training, optimized for cross-device compatibility and speed.</p>
+                <ul class="tags" aria-label="Technologies"><li>WordPress</li><li>Responsive UI</li><li>CSS3</li></ul>
+                <div class="project-links">
+                  <a class="link-btn" href="https://rabito.unaux.com" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of Rabito (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="#rabito">Details<span class="sr-only"> about Rabito</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- CS50 -->
+          <li class="project-card" data-category="cs50">
+            <article>
+              <div class="project-thumb thumb-navy" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#0F2438"/><circle cx="34" cy="31" r="3.5" fill="#F2B84B"/><circle cx="46" cy="31" r="3.5" fill="#52606D"/><circle cx="58" cy="31" r="3.5" fill="#52606D"/><text x="36" y="62" font-family="monospace" font-size="12" fill="#F2B84B">$ make speller</text><text x="36" y="82" font-family="monospace" font-size="12" fill="#9FB3C8">#include &lt;stdio.h&gt;</text><text x="36" y="100" font-family="monospace" font-size="12" fill="#fff">int main(void) {</text><text x="52" y="118" font-family="monospace" font-size="12" fill="#fff">printf("hello, world");</text><text x="36" y="136" font-family="monospace" font-size="12" fill="#fff">}</text><text x="36" y="156" font-family="monospace" font-size="12" fill="#7ED6C8">✓ check50: all tests passed</text></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">CS50 Coursework</p>
+                <h3>Harvard CS50 Capstone &amp; Problem Sets</h3>
+                <p>A collection of memory-safe C algorithms, data structure implementations, Python automation scripts, and SQL queries completed for Harvard's CS50 certificate.</p>
+                <ul class="tags" aria-label="Technologies"><li>C</li><li>Python</li><li>SQL</li><li>Data Structures</li></ul>
+                <div class="project-links">
+                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">Repositories<span class="sr-only"> on GitHub (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="#cs50">Details<span class="sr-only"> about the CS50 coursework</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Portfolio -->
+          <li class="project-card" data-category="web">
+            <article>
+              <div class="project-thumb thumb-mix" aria-hidden="true">
+                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="200" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="200" height="22" rx="10" fill="#16324F"/><rect x="20" y="30" width="200" height="10" fill="#16324F"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><rect x="36" y="54" width="100" height="10" rx="5" fill="#16324F"/><rect x="36" y="70" width="80" height="6" rx="3" fill="#D9E2EC"/><rect x="36" y="84" width="48" height="14" rx="7" fill="#F2B84B"/><rect x="150" y="50" width="54" height="64" rx="8" fill="#0E7C7B"/><rect x="156" y="56" width="54" height="64" rx="8" fill="none" stroke="#F2B84B" stroke-width="3"/><rect x="36" y="128" width="168" height="6" rx="3" fill="#D9E2EC"/><rect x="36" y="128" width="130" height="6" rx="3" fill="#0E7C7B"/><rect x="36" y="144" width="168" height="6" rx="3" fill="#D9E2EC"/><rect x="36" y="144" width="100" height="6" rx="3" fill="#16324F"/><rect x="236" y="48" width="64" height="112" rx="12" fill="#fff"/><rect x="244" y="62" width="48" height="6" rx="3" fill="#16324F"/><rect x="244" y="76" width="36" height="4" rx="2" fill="#D9E2EC"/><rect x="244" y="88" width="48" height="36" rx="6" fill="#0E7C7B"/><rect x="244" y="132" width="30" height="10" rx="5" fill="#F2B84B"/></svg>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Website</p>
+                <h3>Personal Developer Portfolio</h3>
+                <p>This site: a hand-coded, dependency-free, multi-page portfolio with semantic HTML, a custom CSS design system and accessible interactions.</p>
+                <ul class="tags" aria-label="Technologies"><li>HTML5</li><li>CSS Grid</li><li>Vanilla JS</li><li>Accessibility</li></ul>
+                <div class="project-links">
+                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> profile (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="#portfolio">Details<span class="sr-only"> about this portfolio</span></a>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Project details ===== -->
+    <section class="section" aria-labelledby="details-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Project Details</p>
+          <h2 id="details-title">A Closer Look at Each Project</h2>
+          <p>What each project is, what it focuses on, and the technologies behind it.</p>
+        </header>
+
+        <div class="case-list">
+          <!-- MamaCare -->
+          <article class="case reveal" id="mamacare" aria-labelledby="case-mamacare">
+            <div class="case-head">
+              <span class="case-num" aria-hidden="true">01</span>
+              <div>
+                <p class="project-type">Full-Stack Web App · Websites &amp; CS50 &amp; Software</p>
+                <h3 id="case-mamacare">MamaCare Uganda</h3>
+              </div>
+            </div>
+            <div class="case-body">
+              <div>
+                <h4>Overview</h4>
+                <p>A maternal health and care web application designed to provide accessible guidance and digital support, built as a practical software solution.</p>
+                <h4>Focus areas</h4>
+                <ul class="check-list">
+                  <li>Clear, accessible health guidance for expectant and new mothers</li>
+                  <li>Responsive layout that works on everyday mobile phones</li>
+                  <li>Interactive front-end features powered by JavaScript</li>
+                </ul>
+              </div>
+              <aside class="case-meta" aria-label="MamaCare project facts">
+                <dl class="detail-list">
+                  <div><dt>Type</dt><dd>Full-stack web app</dd></div>
+                  <div><dt>Tech stack</dt><dd>Python, HTML/CSS, JavaScript</dd></div>
+                </dl>
+                <div class="case-links">
+                  <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a>
+                </div>
+              </aside>
+            </div>
+          </article>
+
+          <!-- VitaHealth -->
+          <article class="case reveal" id="vitahealth" aria-labelledby="case-vitahealth">
+            <div class="case-head">
+              <span class="case-num" aria-hidden="true">02</span>
+              <div>
+                <p class="project-type">Website</p>
+                <h3 id="case-vitahealth">VitaHealth Web Platform</h3>
+              </div>
+            </div>
+            <div class="case-body">
+              <div>
+                <h4>Overview</h4>
+                <p>A modern, responsive healthcare and wellness website featuring clean service layouts, mobile-first navigation, and accessible typography.</p>
+                <h4>Focus areas</h4>
+                <ul class="check-list">
+                  <li>Clean service layouts that present information at a glance</li>
+                  <li>Mobile-first navigation built with Bootstrap</li>
+                  <li>Accessible, readable typography across devices</li>
+                </ul>
+              </div>
+              <aside class="case-meta" aria-label="VitaHealth project facts">
+                <dl class="detail-list">
+                  <div><dt>Type</dt><dd>Responsive website</dd></div>
+                  <div><dt>Tech stack</dt><dd>HTML5, CSS3, Bootstrap, JavaScript</dd></div>
+                  <div><dt>Hosting</dt><dd>GitHub Pages</dd></div>
+                </dl>
+                <div class="case-links">
+                  <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
+                  <a class="link-btn link-ghost" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">Source Code<span class="sr-only"> (opens in new tab)</span></a>
+                </div>
+              </aside>
+            </div>
+          </article>
+
+          <!-- Rabito -->
+          <article class="case reveal" id="rabito" aria-labelledby="case-rabito">
+            <div class="case-head">
+              <span class="case-num" aria-hidden="true">03</span>
+              <div>
+                <p class="project-type">Website</p>
+                <h3 id="case-rabito">Rabito Web Project</h3>
+              </div>
+            </div>
+            <div class="case-body">
+              <div>
+                <h4>Overview</h4>
+                <p>A custom multi-section business website built during intensive web development training at Era92 Elevate Hub, optimized for cross-device compatibility and speed.</p>
+                <h4>Focus areas</h4>
+                <ul class="check-list">
+                  <li>Multi-section business layout built on WordPress</li>
+                  <li>Responsive UI tested across phones, tablets and desktops</li>
+                  <li>Custom CSS styling and fast page loads</li>
+                </ul>
+              </div>
+              <aside class="case-meta" aria-label="Rabito project facts">
+                <dl class="detail-list">
+                  <div><dt>Type</dt><dd>Business website</dd></div>
+                  <div><dt>Tech stack</dt><dd>WordPress, CSS3, Responsive UI</dd></div>
+                </dl>
+                <div class="case-links">
+                  <a class="link-btn" href="https://rabito.unaux.com" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of Rabito (opens in new tab)</span> ↗</a>
+                </div>
+              </aside>
+            </div>
+          </article>
+
+          <!-- CS50 -->
+          <article class="case reveal" id="cs50" aria-labelledby="case-cs50">
+            <div class="case-head">
+              <span class="case-num" aria-hidden="true">04</span>
+              <div>
+                <p class="project-type">CS50 &amp; Software</p>
+                <h3 id="case-cs50">Harvard CS50 Capstone &amp; Problem Sets</h3>
+              </div>
+            </div>
+            <div class="case-body">
+              <div>
+                <h4>Overview</h4>
+                <p>A collection of memory-safe C algorithms, data structure implementations, Python automation scripts, and SQL queries completed for Harvard's CS50 certificate.</p>
+                <h4>Focus areas</h4>
+                <ul class="check-list">
+                  <li>Searching and sorting algorithms and memory management in C</li>
+                  <li>Data structures such as linked lists and hash tables</li>
+                  <li>Python programs, SQL queries and a Flask web application</li>
+                </ul>
+                <p class="case-note">See the <a href="education.html#milestones">CS50 milestones</a> on the Education page for each stage of the course.</p>
+              </div>
+              <aside class="case-meta" aria-label="CS50 project facts">
+                <dl class="detail-list">
+                  <div><dt>Type</dt><dd>Coursework &amp; capstone</dd></div>
+                  <div><dt>Tech stack</dt><dd>C, Python, SQL, Flask</dd></div>
+                  <div><dt>Status</dt><dd>Completed &amp; certified</dd></div>
+                </dl>
+                <div class="case-links">
+                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">Explore Repositories<span class="sr-only"> (opens in new tab)</span> ↗</a>
+                </div>
+              </aside>
+            </div>
+          </article>
+
+          <!-- Portfolio -->
+          <article class="case reveal" id="portfolio" aria-labelledby="case-portfolio">
+            <div class="case-head">
+              <span class="case-num" aria-hidden="true">05</span>
+              <div>
+                <p class="project-type">Website</p>
+                <h3 id="case-portfolio">Personal Developer Portfolio</h3>
+              </div>
+            </div>
+            <div class="case-body">
+              <div>
+                <h4>Overview</h4>
+                <p>The site you are on now: a hand-coded, multi-page portfolio built with no frameworks or libraries.</p>
+                <h4>Focus areas</h4>
+                <ul class="check-list">
+                  <li>Semantic HTML5 and a shared CSS design system across six pages</li>
+                  <li>Accessible mobile menu, project filters and validated contact form</li>
+                  <li>Respects reduced-motion preferences and works on any screen size</li>
+                </ul>
+              </div>
+              <aside class="case-meta" aria-label="Portfolio project facts">
+                <dl class="detail-list">
+                  <div><dt>Type</dt><dd>Multi-page website</dd></div>
+                  <div><dt>Tech stack</dt><dd>HTML5, CSS3, vanilla JavaScript</dd></div>
+                  <div><dt>Hosting</dt><dd>GitHub Pages</dd></div>
+                </dl>
+                <div class="case-links">
+                  <a class="link-btn" href="https://github.com/francisavier11-byte" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only"> (opens in new tab)</span> ↗</a>
+                </div>
+              </aside>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="cta-banner reveal">
+        <div class="container cta-inner">
+          <div>
+            <h2>Like what you see?</h2>
+            <p>Let's discuss your goals and bring your vision online.</p>
+          </div>
+          <a class="btn btn-gold" href="contact.html">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">Francis <span>Xavier</span></a>
+        <p>Full-Stack Web Developer · Harvard CS50 Graduate</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills &amp; Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> Francis Xavier Mutyaba · Kyegera, Uganda</p>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
