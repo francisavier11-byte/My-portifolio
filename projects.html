@@ -39,7 +39,7 @@
         <li><a class="nav-link" href="about.html">About</a></li>
         <li><a class="nav-link" href="skills.html">Skills &amp; Services</a></li>
         <li><a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a></li>
-        <li><a class="nav-link" href="education.html">Education</a></li>
+        <!-- <li><a class="nav-link" href="education.html">Education</a></li> -->
         <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -50,7 +50,7 @@
     <section class="page-hero" aria-labelledby="page-title">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Projects</li></ol>
+          <!-- <ol><li><a href="index.html">Home</a></li><li aria-current="page">Projects</li></ol> -->
         </nav>
         <p class="eyebrow eyebrow-light">Portfolio</p>
         <h1 id="page-title">Featured Projects &amp; Coursework</h1>
@@ -71,64 +71,62 @@
         <p class="sr-only" id="filter-status" aria-live="polite"></p>
 
         <ul class="projects-grid">
-          <!-- MamaCare -->
-          <li class="project-card" data-category="web cs50">
-            <article>
-              <div class="project-thumb thumb-rose" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#16324F"/><rect x="20" y="30" width="280" height="10" fill="#16324F"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><path d="M80 104c-14-10-24-18-24-30a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 12-10 20-24 30z" fill="#E86A92"/><rect x="128" y="62" width="140" height="12" rx="6" fill="#16324F"/><rect x="128" y="82" width="110" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="96" width="124" height="8" rx="4" fill="#D9E2EC"/><rect x="128" y="116" width="64" height="18" rx="9" fill="#0E7C7B"/><rect x="40" y="140" width="76" height="14" rx="4" fill="#F0F4F8"/></svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Full-Stack Web App</p>
-                <h3>MamaCare Uganda</h3>
-                <p>A maternal health and care web application designed to provide accessible guidance and digital support, built as a practical software solution.</p>
-                <ul class="tags" aria-label="Technologies"><li>Python</li><li>HTML/CSS</li><li>JavaScript</li><li>Web App</li></ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
-                  <a class="link-btn link-ghost" href="#mamacare">Details<span class="sr-only"> about MamaCare Uganda</span></a>
-                </div>
-              </div>
-            </article>
-          </li>
+         <!-- 1. MamaCare Uganda -->
+  <li class="project-card reveal">
+    <article>
+      <div class="project-thumb thumb-rose">
+        <img src="https://i.postimg.cc/JzBdMT3n/Screenshot-from-2026-12-04-10-11-06.png" alt="Screenshot of the MamaCare Uganda website" loading="lazy">
+      </div>
+      <div class="project-body">
+        <p class="project-type">Full-Stack Web App</p>
+        <h3>MamaCare Uganda</h3>
+        <p>A maternal health and care web application designed to provide accessible guidance and digital support.</p>
+        <div class="project-links">
+          <a class="link-btn" href="https://mamacare-web.pages.dev/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> of MamaCare Uganda (opens in new tab)</span> ↗</a>
+          <a class="link-btn link-ghost" href="projects.html#mamacare">Details<span class="sr-only"> about MamaCare Uganda</span></a>
+        </div>
+      </div>
+    </article>
+  </li>
+          
 
-          <!-- VitaHealth -->
-          <li class="project-card" data-category="web">
-            <article>
-              <div class="project-thumb thumb-teal" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#0E7C7B"/><rect x="20" y="30" width="280" height="10" fill="#0E7C7B"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><rect x="36" y="54" width="120" height="12" rx="6" fill="#16324F"/><rect x="36" y="74" width="96" height="8" rx="4" fill="#D9E2EC"/><rect x="36" y="92" width="58" height="16" rx="8" fill="#F2B84B"/><rect x="190" y="52" width="92" height="60" rx="8" fill="#E6F4F1"/><path d="M225 62h16v10h10v16h-10v10h-16V88h-10V72h10z" fill="#0E7C7B"/><rect x="36" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="122" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/><rect x="208" y="124" width="76" height="32" rx="6" fill="#F0F4F8"/></svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Website</p>
-                <h3>VitaHealth Web Platform</h3>
-                <p>A modern, responsive healthcare and wellness website featuring clean service layouts, mobile-first navigation, and accessible typography.</p>
-                <ul class="tags" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li></ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
-                  <a class="link-btn link-ghost" href="#vitahealth">Details<span class="sr-only"> about VitaHealth</span></a>
-                </div>
-              </div>
-            </article>
-          </li>
+          <!-- 2. VitaHealth -->
+  <li class="project-card reveal">
+    <article>
+      <div class="project-thumb thumb-teal">
+        <img src="https://i.postimg.cc/3rP2jqLg/Screenshot-20261118-131738-Chrome.jpg" alt="Screenshot of the VitaHealth website" loading="lazy">
+      </div>
+      <div class="project-body">
+        <p class="project-type">Website</p>
+        <h3>VitaHealth Web Platform</h3>
+        <p>A modern, responsive healthcare and wellness website with mobile-first navigation and accessible typography.</p>
+        <div class="project-links">
+          <a class="link-btn" href="https://francisavier11-byte.github.io/vitahealth" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of VitaHealth (opens in new tab)</span> ↗</a>
+          <a class="link-btn link-ghost" href="projects.html#vitahealth">Details<span class="sr-only"> about VitaHealth</span></a>
+        </div>
+      </div>
+    </article>
+  </li>
 
-          <!-- Rabito -->
-          <li class="project-card" data-category="web">
-            <article>
-              <div class="project-thumb thumb-gold" aria-hidden="true">
-                <svg viewBox="0 0 320 180" class="thumb-svg"><rect x="20" y="18" width="280" height="150" rx="10" fill="#fff"/><rect x="20" y="18" width="280" height="22" rx="10" fill="#1F2933"/><rect x="20" y="30" width="280" height="10" fill="#1F2933"/><circle cx="34" cy="29" r="3.5" fill="#F2B84B"/><circle cx="46" cy="29" r="3.5" fill="#fff" opacity=".6"/><circle cx="58" cy="29" r="3.5" fill="#fff" opacity=".6"/><rect x="20" y="40" width="280" height="62" fill="#16324F"/><rect x="100" y="56" width="120" height="12" rx="6" fill="#fff"/><rect x="124" y="76" width="72" height="14" rx="7" fill="#F2B84B"/><rect x="36" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><rect x="124" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><rect x="212" y="114" width="72" height="42" rx="6" fill="#F0F4F8"/><circle cx="72" cy="128" r="7" fill="#0E7C7B"/><circle cx="160" cy="128" r="7" fill="#0E7C7B"/><circle cx="248" cy="128" r="7" fill="#0E7C7B"/></svg>
-              </div>
-              <div class="project-body">
-                <p class="project-type">Website</p>
-                <h3>Rabito Web Project</h3>
-                <p>A custom multi-section business website built during intensive web development training, optimized for cross-device compatibility and speed.</p>
-                <ul class="tags" aria-label="Technologies"><li>WordPress</li><li>Responsive UI</li><li>CSS3</li></ul>
-                <div class="project-links">
-                  <a class="link-btn" href="https://rabito.unaux.com" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of Rabito (opens in new tab)</span> ↗</a>
-                  <a class="link-btn link-ghost" href="#rabito">Details<span class="sr-only"> about Rabito</span></a>
-                </div>
-              </div>
-            </article>
-          </li>
+          <!-- 3. Rabito -->
+  <li class="project-card reveal">
+    <article>
+      <div class="project-thumb thumb-gold">
+        <img src="https://i.postimg.cc/vZ4qzG0Y/Screenshot-from-2026-12-04-10-48-55.png" alt="Screenshot of the Rabito business website" loading="lazy">
+      </div>
+      <div class="project-body">
+        <p class="project-type">Website</p>
+        <h3>Rabito Web Project</h3>
+        <p>A custom multi-section business website, optimized for cross-device compatibility and speed.</p>
+        <div class="project-links">
+          <a class="link-btn" href="https://rabito.unaux.com" target="_blank" rel="noopener noreferrer">Live Site<span class="sr-only"> of Rabito (opens in new tab)</span> ↗</a>
+          <a class="link-btn link-ghost" href="projects.html#rabito">Details<span class="sr-only"> about Rabito</span></a>
+        </div>
+      </div>
+    </article>
+  </li>
 
-          <!-- CS50 -->
+          <!-- CS50
           <li class="project-card" data-category="cs50">
             <article>
               <div class="project-thumb thumb-navy" aria-hidden="true">
@@ -145,7 +143,7 @@
                 </div>
               </div>
             </article>
-          </li>
+          </li> -->
 
           <!-- Portfolio -->
           <li class="project-card" data-category="web">
@@ -279,7 +277,7 @@
           </article>
 
           <!-- CS50 -->
-          <article class="case reveal" id="cs50" aria-labelledby="case-cs50">
+          <!-- <article class="case reveal" id="cs50" aria-labelledby="case-cs50">
             <div class="case-head">
               <span class="case-num" aria-hidden="true">04</span>
               <div>
@@ -310,7 +308,7 @@
                 </div>
               </aside>
             </div>
-          </article>
+          </article> -->
 
           <!-- Portfolio -->
           <article class="case reveal" id="portfolio" aria-labelledby="case-portfolio">
